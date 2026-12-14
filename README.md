@@ -1,4 +1,4 @@
-# QuickKart: Why Don't Tier-2 Customers Come Back?
+# QuickKart
 
 SQL capstone (MySQL 8) on a synthetic quick-commerce dataset: 5 tables, ~80,000 rows, Jan to Nov 2026.
 
