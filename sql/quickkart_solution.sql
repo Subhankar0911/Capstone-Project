@@ -1,7 +1,7 @@
 -- =====================================================================
 --  QuickKart: Why Don't Tier-2 Customers Come Back?
 --  SQL Capstone Project  |  MySQL 8.0
---  Author: <your name>   |   Data: 1 Jan 2026 - 30 Nov 2026
+--  Author: <Subhankar Dutta>   |   Data: 1 Jan 2026 - 30 Nov 2026
 -- =====================================================================
 --  How to run: execute quickkart_setup.sql (or setup_from_csv.sql) first,
 --  then run this file top to bottom. Every query was tested on MySQL 8.0.
