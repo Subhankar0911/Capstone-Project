@@ -2,8 +2,6 @@
 
 SQL capstone (MySQL 8) on a synthetic quick-commerce dataset: 5 tables, ~80,000 rows, Jan to Nov 2026.
 
-**Answer for the CEO:** Pause the 10-store Tier-2 expansion until the five failing Tier-2 stores reach Coimbatore's delivery and stock standard. A Tier-2 customer with a good first order repeats at 64% (Tier-1: 71%), but only 1 in 3 Tier-2 customers gets one.
-
 ## Key findings
 | | Tier-1 | Tier-2 |
 |---|---|---|
